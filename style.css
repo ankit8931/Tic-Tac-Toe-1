@@ -1,0 +1,42 @@
+/* Custom Styles for the Grid */
+#board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 0.5rem;
+    width: 100%;
+    max-width: 300px; /* Max size for the board */
+    aspect-ratio: 1 / 1;
+    margin: 0 auto;
+}
+
+.cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #1f2937; /* Dark gray background */
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 0.5rem;
+    transition: background-color 0.1s ease;
+    color: #f9f9f9; /* Light text color */
+}
+
+.cell:hover {
+    background-color: #374151; /* Slightly lighter gray on hover */
+}
+
+/* Style for 'X' and 'O' - jab cell khali na ho */
+.cell:not(:empty) {
+    cursor: default;
+}
+
+/* Center the application vertically and horizontally */
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0d1117; /* Very dark background */
+}
